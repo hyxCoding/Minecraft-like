@@ -1,0 +1,80 @@
+[
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\main.cpp.obj -c D:\\vscode_project\\openglProject\\src\\main.cpp",
+  "file": "D:/vscode_project/openglProject/src/main.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\gcc.exe  @CMakeFiles\\OpenGLProject.dir\\includes_C.rsp -g -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\glad.c.obj -c D:\\vscode_project\\openglProject\\src\\glad.c",
+  "file": "D:/vscode_project/openglProject/src/glad.c",
+  "output": "CMakeFiles/OpenGLProject.dir/src/glad.c.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\stb_image_wrapper.cpp.obj -c D:\\vscode_project\\openglProject\\src\\stb_image_wrapper.cpp",
+  "file": "D:/vscode_project/openglProject/src/stb_image_wrapper.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/stb_image_wrapper.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\shader.cpp.obj -c D:\\vscode_project\\openglProject\\src\\shader.cpp",
+  "file": "D:/vscode_project/openglProject/src/shader.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/shader.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\camera.cpp.obj -c D:\\vscode_project\\openglProject\\src\\camera.cpp",
+  "file": "D:/vscode_project/openglProject/src/camera.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/camera.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\mesh.cpp.obj -c D:\\vscode_project\\openglProject\\src\\mesh.cpp",
+  "file": "D:/vscode_project/openglProject/src/mesh.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/mesh.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\model.cpp.obj -c D:\\vscode_project\\openglProject\\src\\model.cpp",
+  "file": "D:/vscode_project/openglProject/src/model.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/model.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\block.cpp.obj -c D:\\vscode_project\\openglProject\\src\\block.cpp",
+  "file": "D:/vscode_project/openglProject/src/block.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/block.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\blockManager.cpp.obj -c D:\\vscode_project\\openglProject\\src\\blockManager.cpp",
+  "file": "D:/vscode_project/openglProject/src/blockManager.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/blockManager.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\textureLoader.cpp.obj -c D:\\vscode_project\\openglProject\\src\\textureLoader.cpp",
+  "file": "D:/vscode_project/openglProject/src/textureLoader.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/textureLoader.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\skybox.cpp.obj -c D:\\vscode_project\\openglProject\\src\\skybox.cpp",
+  "file": "D:/vscode_project/openglProject/src/skybox.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/skybox.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\collisionBox.cpp.obj -c D:\\vscode_project\\openglProject\\src\\collisionBox.cpp",
+  "file": "D:/vscode_project/openglProject/src/collisionBox.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/collisionBox.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\crosshair.cpp.obj -c D:\\vscode_project\\openglProject\\src\\crosshair.cpp",
+  "file": "D:/vscode_project/openglProject/src/crosshair.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/crosshair.cpp.obj"
+}
+]

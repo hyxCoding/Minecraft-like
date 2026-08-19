@@ -1,0 +1,2640 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.22631 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeMinGWFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mingw32-make.exe"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "c:/MinGW/bin/"
+      - "/MinGW/bin/"
+      - "/REGISTRY-NOTFOUND/MinGW/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/mingw32-make.exe.com"
+    found: "D:/TDMGCC/bin/mingw32-make.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: D:/TDMGCC/bin/gcc.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.exe"
+      
+      The C compiler identification is GNU, found in:
+        D:/vscode_project/openglProject/build/CMakeFiles/4.4.0/CompilerIdC/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/ar.com"
+    found: "D:/TDMGCC/bin/ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/ranlib.com"
+    found: "D:/TDMGCC/bin/ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/strip.com"
+    found: "D:/TDMGCC/bin/strip.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/ld.com"
+    found: "D:/TDMGCC/bin/ld.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/nm.com"
+    found: "D:/TDMGCC/bin/nm.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/objdump.com"
+    found: "D:/TDMGCC/bin/objdump.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/objcopy.com"
+    found: "D:/TDMGCC/bin/objcopy.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/readelf.com"
+    found: "D:/TDMGCC/bin/readelf.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/dlltool.com"
+    found: "D:/TDMGCC/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/addr2line.com"
+    found: "D:/TDMGCC/bin/addr2line.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/tapi.com"
+      - "D:/TDMGCC/bin/tapi.exe"
+      - "D:/TDMGCC/bin/tapi"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/tapi.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/tapi.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/tapi"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi"
+      - "C:/WINDOWS/System32/tapi.com"
+      - "C:/WINDOWS/System32/tapi.exe"
+      - "C:/WINDOWS/System32/tapi"
+      - "C:/WINDOWS/tapi.com"
+      - "C:/WINDOWS/tapi.exe"
+      - "C:/WINDOWS/tapi"
+      - "C:/WINDOWS/System32/wbem/tapi.com"
+      - "C:/WINDOWS/System32/wbem/tapi.exe"
+      - "C:/WINDOWS/System32/wbem/tapi"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/tapi"
+      - "C:/WINDOWS/System32/OpenSSH/tapi.com"
+      - "C:/WINDOWS/System32/OpenSSH/tapi.exe"
+      - "C:/WINDOWS/System32/OpenSSH/tapi"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/tapi.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/tapi.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/tapi"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/tapi.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/tapi.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/tapi"
+      - "D:/Git/cmd/tapi.com"
+      - "D:/Git/cmd/tapi.exe"
+      - "D:/Git/cmd/tapi"
+      - "C:/Program Files/CMake/bin/tapi.com"
+      - "C:/Program Files/CMake/bin/tapi.exe"
+      - "C:/Program Files/CMake/bin/tapi"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "D:/Microsoft VS Code/bin/tapi.com"
+      - "D:/Microsoft VS Code/bin/tapi.exe"
+      - "D:/Microsoft VS Code/bin/tapi"
+      - "D:/mingw/mingw64/bin/tapi.com"
+      - "D:/mingw/mingw64/bin/tapi.exe"
+      - "D:/mingw/mingw64/bin/tapi"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/tapi.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/tapi.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-10.3"
+      - "gcc-ar-10"
+      - "gcc-ar10"
+      - "gcc-ar"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/gcc-ar-10.3.com"
+      - "D:/TDMGCC/bin/gcc-ar-10.3.exe"
+      - "D:/TDMGCC/bin/gcc-ar-10.3"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.3.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.3.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.3"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.3.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.3.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.3"
+      - "C:/WINDOWS/System32/gcc-ar-10.3.com"
+      - "C:/WINDOWS/System32/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/System32/gcc-ar-10.3"
+      - "C:/WINDOWS/gcc-ar-10.3.com"
+      - "C:/WINDOWS/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/gcc-ar-10.3"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.3.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.3"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.3.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.3"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.3.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.3"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.3.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.3.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.3"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.3.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.3.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.3"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.3.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.3.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.3"
+      - "D:/Git/cmd/gcc-ar-10.3.com"
+      - "D:/Git/cmd/gcc-ar-10.3.exe"
+      - "D:/Git/cmd/gcc-ar-10.3"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.3.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.3.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.3"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.3.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.3.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.3"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.3.com"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.3.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.3"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.3.com"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.3.exe"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.3"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.3.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.3.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.3"
+      - "D:/TDMGCC/bin/gcc-ar-10.com"
+      - "D:/TDMGCC/bin/gcc-ar-10.exe"
+      - "D:/TDMGCC/bin/gcc-ar-10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10"
+      - "C:/WINDOWS/System32/gcc-ar-10.com"
+      - "C:/WINDOWS/System32/gcc-ar-10.exe"
+      - "C:/WINDOWS/System32/gcc-ar-10"
+      - "C:/WINDOWS/gcc-ar-10.com"
+      - "C:/WINDOWS/gcc-ar-10.exe"
+      - "C:/WINDOWS/gcc-ar-10"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10"
+      - "D:/Git/cmd/gcc-ar-10.com"
+      - "D:/Git/cmd/gcc-ar-10.exe"
+      - "D:/Git/cmd/gcc-ar-10"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-10"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.com"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.com"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.exe"
+      - "D:/mingw/mingw64/bin/gcc-ar-10"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10"
+      - "D:/TDMGCC/bin/gcc-ar10.com"
+      - "D:/TDMGCC/bin/gcc-ar10.exe"
+      - "D:/TDMGCC/bin/gcc-ar10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar10"
+      - "C:/WINDOWS/System32/gcc-ar10.com"
+      - "C:/WINDOWS/System32/gcc-ar10.exe"
+      - "C:/WINDOWS/System32/gcc-ar10"
+      - "C:/WINDOWS/gcc-ar10.com"
+      - "C:/WINDOWS/gcc-ar10.exe"
+      - "C:/WINDOWS/gcc-ar10"
+      - "C:/WINDOWS/System32/wbem/gcc-ar10.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ar10.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ar10"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar10.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar10.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar10"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar10.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar10.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar10"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar10.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar10.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar10"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar10.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar10.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar10"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar10.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar10.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar10"
+      - "D:/Git/cmd/gcc-ar10.com"
+      - "D:/Git/cmd/gcc-ar10.exe"
+      - "D:/Git/cmd/gcc-ar10"
+      - "C:/Program Files/CMake/bin/gcc-ar10.com"
+      - "C:/Program Files/CMake/bin/gcc-ar10.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar10"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar10.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar10.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar10"
+      - "D:/Microsoft VS Code/bin/gcc-ar10.com"
+      - "D:/Microsoft VS Code/bin/gcc-ar10.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ar10"
+      - "D:/mingw/mingw64/bin/gcc-ar10.com"
+      - "D:/mingw/mingw64/bin/gcc-ar10.exe"
+      - "D:/mingw/mingw64/bin/gcc-ar10"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar10.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar10.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar10"
+      - "D:/TDMGCC/bin/gcc-ar.com"
+    found: "D:/TDMGCC/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-10.3"
+      - "gcc-ranlib-10"
+      - "gcc-ranlib10"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/gcc-ranlib-10.3.com"
+      - "D:/TDMGCC/bin/gcc-ranlib-10.3.exe"
+      - "D:/TDMGCC/bin/gcc-ranlib-10.3"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.3.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.3.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.3"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.3.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.3.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.3"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.3"
+      - "C:/WINDOWS/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/gcc-ranlib-10.3"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.3"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.3"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.3"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.3.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.3.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.3"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.3.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.3.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.3"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.3.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.3.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.3"
+      - "D:/Git/cmd/gcc-ranlib-10.3.com"
+      - "D:/Git/cmd/gcc-ranlib-10.3.exe"
+      - "D:/Git/cmd/gcc-ranlib-10.3"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.3.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.3.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.3"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.3.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.3.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.3"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.3.com"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.3.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.3"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.3.com"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.3.exe"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.3"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.3.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.3.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.3"
+      - "D:/TDMGCC/bin/gcc-ranlib-10.com"
+      - "D:/TDMGCC/bin/gcc-ranlib-10.exe"
+      - "D:/TDMGCC/bin/gcc-ranlib-10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.com"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/System32/gcc-ranlib-10"
+      - "C:/WINDOWS/gcc-ranlib-10.com"
+      - "C:/WINDOWS/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/gcc-ranlib-10"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10"
+      - "D:/Git/cmd/gcc-ranlib-10.com"
+      - "D:/Git/cmd/gcc-ranlib-10.exe"
+      - "D:/Git/cmd/gcc-ranlib-10"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.com"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.com"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.exe"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10"
+      - "D:/TDMGCC/bin/gcc-ranlib10.com"
+      - "D:/TDMGCC/bin/gcc-ranlib10.exe"
+      - "D:/TDMGCC/bin/gcc-ranlib10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib10"
+      - "C:/WINDOWS/System32/gcc-ranlib10.com"
+      - "C:/WINDOWS/System32/gcc-ranlib10.exe"
+      - "C:/WINDOWS/System32/gcc-ranlib10"
+      - "C:/WINDOWS/gcc-ranlib10.com"
+      - "C:/WINDOWS/gcc-ranlib10.exe"
+      - "C:/WINDOWS/gcc-ranlib10"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib10.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib10.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib10"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib10.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib10.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib10"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib10.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib10.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib10"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib10.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib10.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib10"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib10.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib10.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib10"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib10.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib10.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib10"
+      - "D:/Git/cmd/gcc-ranlib10.com"
+      - "D:/Git/cmd/gcc-ranlib10.exe"
+      - "D:/Git/cmd/gcc-ranlib10"
+      - "C:/Program Files/CMake/bin/gcc-ranlib10.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib10.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib10"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib10.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib10.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib10"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib10.com"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib10.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib10"
+      - "D:/mingw/mingw64/bin/gcc-ranlib10.com"
+      - "D:/mingw/mingw64/bin/gcc-ranlib10.exe"
+      - "D:/mingw/mingw64/bin/gcc-ranlib10"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib10.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib10.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib10"
+      - "D:/TDMGCC/bin/gcc-ranlib.com"
+    found: "D:/TDMGCC/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: D:/TDMGCC/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        D:/vscode_project/openglProject/build/CMakeFiles/4.4.0/CompilerIdCXX/a.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-10.3"
+      - "gcc-ar-10"
+      - "gcc-ar10"
+      - "gcc-ar"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/gcc-ar-10.3.com"
+      - "D:/TDMGCC/bin/gcc-ar-10.3.exe"
+      - "D:/TDMGCC/bin/gcc-ar-10.3"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.3.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.3.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.3"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.3.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.3.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.3"
+      - "C:/WINDOWS/System32/gcc-ar-10.3.com"
+      - "C:/WINDOWS/System32/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/System32/gcc-ar-10.3"
+      - "C:/WINDOWS/gcc-ar-10.3.com"
+      - "C:/WINDOWS/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/gcc-ar-10.3"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.3.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.3"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.3.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.3"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.3.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.3.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.3"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.3.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.3.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.3"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.3.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.3.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.3"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.3.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.3.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.3"
+      - "D:/Git/cmd/gcc-ar-10.3.com"
+      - "D:/Git/cmd/gcc-ar-10.3.exe"
+      - "D:/Git/cmd/gcc-ar-10.3"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.3.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.3.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.3"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.3.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.3.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.3"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.3.com"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.3.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.3"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.3.com"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.3.exe"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.3"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.3.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.3.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.3"
+      - "D:/TDMGCC/bin/gcc-ar-10.com"
+      - "D:/TDMGCC/bin/gcc-ar-10.exe"
+      - "D:/TDMGCC/bin/gcc-ar-10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-10"
+      - "C:/WINDOWS/System32/gcc-ar-10.com"
+      - "C:/WINDOWS/System32/gcc-ar-10.exe"
+      - "C:/WINDOWS/System32/gcc-ar-10"
+      - "C:/WINDOWS/gcc-ar-10.com"
+      - "C:/WINDOWS/gcc-ar-10.exe"
+      - "C:/WINDOWS/gcc-ar-10"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ar-10"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-10"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar-10"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-10"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar-10"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-10"
+      - "D:/Git/cmd/gcc-ar-10.com"
+      - "D:/Git/cmd/gcc-ar-10.exe"
+      - "D:/Git/cmd/gcc-ar-10"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.com"
+      - "C:/Program Files/CMake/bin/gcc-ar-10.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar-10"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar-10"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.com"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ar-10"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.com"
+      - "D:/mingw/mingw64/bin/gcc-ar-10.exe"
+      - "D:/mingw/mingw64/bin/gcc-ar-10"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar-10"
+      - "D:/TDMGCC/bin/gcc-ar10.com"
+      - "D:/TDMGCC/bin/gcc-ar10.exe"
+      - "D:/TDMGCC/bin/gcc-ar10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar10"
+      - "C:/WINDOWS/System32/gcc-ar10.com"
+      - "C:/WINDOWS/System32/gcc-ar10.exe"
+      - "C:/WINDOWS/System32/gcc-ar10"
+      - "C:/WINDOWS/gcc-ar10.com"
+      - "C:/WINDOWS/gcc-ar10.exe"
+      - "C:/WINDOWS/gcc-ar10"
+      - "C:/WINDOWS/System32/wbem/gcc-ar10.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ar10.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ar10"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar10.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar10.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar10"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar10.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar10.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ar10"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar10.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar10.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar10"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar10.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar10.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ar10"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar10.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar10.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar10"
+      - "D:/Git/cmd/gcc-ar10.com"
+      - "D:/Git/cmd/gcc-ar10.exe"
+      - "D:/Git/cmd/gcc-ar10"
+      - "C:/Program Files/CMake/bin/gcc-ar10.com"
+      - "C:/Program Files/CMake/bin/gcc-ar10.exe"
+      - "C:/Program Files/CMake/bin/gcc-ar10"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar10.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar10.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ar10"
+      - "D:/Microsoft VS Code/bin/gcc-ar10.com"
+      - "D:/Microsoft VS Code/bin/gcc-ar10.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ar10"
+      - "D:/mingw/mingw64/bin/gcc-ar10.com"
+      - "D:/mingw/mingw64/bin/gcc-ar10.exe"
+      - "D:/mingw/mingw64/bin/gcc-ar10"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar10.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar10.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ar10"
+      - "D:/TDMGCC/bin/gcc-ar.com"
+    found: "D:/TDMGCC/bin/gcc-ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-10.3"
+      - "gcc-ranlib-10"
+      - "gcc-ranlib10"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+    searched_directories:
+      - "D:/TDMGCC/bin/gcc-ranlib-10.3.com"
+      - "D:/TDMGCC/bin/gcc-ranlib-10.3.exe"
+      - "D:/TDMGCC/bin/gcc-ranlib-10.3"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.3.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.3.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.3"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.3.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.3.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.3"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.3"
+      - "C:/WINDOWS/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/gcc-ranlib-10.3"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.3"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.3"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.3.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.3.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.3"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.3.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.3.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.3"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.3.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.3.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.3"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.3.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.3.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.3"
+      - "D:/Git/cmd/gcc-ranlib-10.3.com"
+      - "D:/Git/cmd/gcc-ranlib-10.3.exe"
+      - "D:/Git/cmd/gcc-ranlib-10.3"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.3.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.3.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.3"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.3.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.3.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.3"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.3.com"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.3.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.3"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.3.com"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.3.exe"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.3"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.3.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.3.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.3"
+      - "D:/TDMGCC/bin/gcc-ranlib-10.com"
+      - "D:/TDMGCC/bin/gcc-ranlib-10.exe"
+      - "D:/TDMGCC/bin/gcc-ranlib-10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-10"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.com"
+      - "C:/WINDOWS/System32/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/System32/gcc-ranlib-10"
+      - "C:/WINDOWS/gcc-ranlib-10.com"
+      - "C:/WINDOWS/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/gcc-ranlib-10"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib-10"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-10"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib-10"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-10"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib-10"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-10"
+      - "D:/Git/cmd/gcc-ranlib-10.com"
+      - "D:/Git/cmd/gcc-ranlib-10.exe"
+      - "D:/Git/cmd/gcc-ranlib-10"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib-10"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-10"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.com"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib-10"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.com"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10.exe"
+      - "D:/mingw/mingw64/bin/gcc-ranlib-10"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib-10"
+      - "D:/TDMGCC/bin/gcc-ranlib10.com"
+      - "D:/TDMGCC/bin/gcc-ranlib10.exe"
+      - "D:/TDMGCC/bin/gcc-ranlib10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib10"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib10.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib10.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib10"
+      - "C:/WINDOWS/System32/gcc-ranlib10.com"
+      - "C:/WINDOWS/System32/gcc-ranlib10.exe"
+      - "C:/WINDOWS/System32/gcc-ranlib10"
+      - "C:/WINDOWS/gcc-ranlib10.com"
+      - "C:/WINDOWS/gcc-ranlib10.exe"
+      - "C:/WINDOWS/gcc-ranlib10"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib10.com"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib10.exe"
+      - "C:/WINDOWS/System32/wbem/gcc-ranlib10"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib10.com"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib10.exe"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib10"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib10.com"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib10.exe"
+      - "C:/WINDOWS/System32/OpenSSH/gcc-ranlib10"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib10.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib10.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib10"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib10.com"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib10.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/gcc-ranlib10"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib10.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib10.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib10"
+      - "D:/Git/cmd/gcc-ranlib10.com"
+      - "D:/Git/cmd/gcc-ranlib10.exe"
+      - "D:/Git/cmd/gcc-ranlib10"
+      - "C:/Program Files/CMake/bin/gcc-ranlib10.com"
+      - "C:/Program Files/CMake/bin/gcc-ranlib10.exe"
+      - "C:/Program Files/CMake/bin/gcc-ranlib10"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib10.com"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib10.exe"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/gcc-ranlib10"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib10.com"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib10.exe"
+      - "D:/Microsoft VS Code/bin/gcc-ranlib10"
+      - "D:/mingw/mingw64/bin/gcc-ranlib10.com"
+      - "D:/mingw/mingw64/bin/gcc-ranlib10.exe"
+      - "D:/mingw/mingw64/bin/gcc-ranlib10"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib10.com"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib10.exe"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/gcc-ranlib10"
+      - "D:/TDMGCC/bin/gcc-ranlib.com"
+    found: "D:/TDMGCC/bin/gcc-ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU.cmake:167 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-C.cmake:2 (__windows_compiler_gnu)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "windres"
+      - "windres"
+    candidate_directories:
+      - "D:/TDMGCC/bin/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/WINDOWS/System32/"
+      - "C:/WINDOWS/"
+      - "C:/WINDOWS/System32/wbem/"
+      - "C:/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "C:/WINDOWS/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/STMicroelectronics/STM32 ST-LINK Utility/ST-LINK Utility/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "D:/Git/cmd/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/17844/AppData/Local/Microsoft/WindowsApps/"
+      - "D:/Microsoft VS Code/bin/"
+      - "D:/mingw/mingw64/bin/"
+      - "D:/devc++/Dev-Cpp/MinGW64/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/OpenGLProject/bin/"
+      - "C:/Program Files (x86)/OpenGLProject/sbin/"
+      - "C:/Program Files (x86)/OpenGLProject/"
+    searched_directories:
+      - "D:/TDMGCC/bin/windres.com"
+    found: "D:/TDMGCC/bin/windres.exe"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/OpenGLProject"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/OpenGLProject"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-pzsy09"
+      binary: "D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-pzsy09"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-pzsy09'
+        
+        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 D:/TDMGCC/bin/mingw32-make.exe -f Makefile cmTC_ed9b6/fast
+        D:/TDMGCC/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_ed9b6.dir\\build.make CMakeFiles/cmTC_ed9b6.dir/build
+        mingw32-make.exe[1]: Entering directory 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-pzsy09'
+        Building C object CMakeFiles/cmTC_ed9b6.dir/CMakeCCompilerABI.c.obj
+        D:\\TDMGCC\\bin\\gcc.exe   -v -o CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj -c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+        Using built-in specs.
+        COLLECT_GCC=D:\\TDMGCC\\bin\\gcc.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../../../src/gcc-git-10.3.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,jit,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-filesystem-ts=yes --disable-libstdcxx-pch --enable-libstdcxx-threads --enable-libstdcxx-time=yes --enable-mingw-wildcard --with-gnu-ld --disable-werror --enable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=https://github.com/jmeubank/tdm-gcc/issues
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 10.3.0 (tdm64-1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64'
+         D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/cc1.exe -quiet -v -iprefix D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/ -D_REENTRANT C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj -version -o C:\\Users\\17844\\AppData\\Local\\Temp\\ccbFIHJs.s
+        GNU C17 (tdm64-1) version 10.3.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 10.3.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.23-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include
+        End of search list.
+        GNU C17 (tdm64-1) version 10.3.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 10.3.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.23-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 68074fcaab9f6b1377b55f7cea05149b
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64'
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj C:\\Users\\17844\\AppData\\Local\\Temp\\ccbFIHJs.s
+        GNU assembler version 2.36.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.36.1
+        COMPILER_PATH=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/;D:/TDMGCC/bin/../libexec/gcc/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/;D:/TDMGCC/bin/../lib/gcc/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64'
+        Linking C executable cmTC_ed9b6.exe
+        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E cmake_link_script CMakeFiles\\cmTC_ed9b6.dir\\link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=D:\\TDMGCC\\bin\\gcc.exe
+        COLLECT_LTO_WRAPPER=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../../../src/gcc-git-10.3.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,jit,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-filesystem-ts=yes --disable-libstdcxx-pch --enable-libstdcxx-threads --enable-libstdcxx-time=yes --enable-mingw-wildcard --with-gnu-ld --disable-werror --enable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=https://github.com/jmeubank/tdm-gcc/issues
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 10.3.0 (tdm64-1) 
+        COMPILER_PATH=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/;D:/TDMGCC/bin/../libexec/gcc/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/;D:/TDMGCC/bin/../lib/gcc/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ed9b6.exe' '-mtune=generic' '-march=x86-64'
+         D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/collect2.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccDrrAt2.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_ed9b6.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_ed9b6.dir/objects.a --no-whole-archive --out-implib libcmTC_ed9b6.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o
+        collect2 version 10.3.0
+        D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccDrrAt2.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_ed9b6.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_ed9b6.dir/objects.a --no-whole-archive --out-implib libcmTC_ed9b6.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o
+        GNU ld (GNU Binutils) 2.36.1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ed9b6.exe' '-mtune=generic' '-march=x86-64'
+        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E rm -f CMakeFiles\\cmTC_ed9b6.dir/objects.a
+        D:\\TDMGCC\\bin\\ar.exe qc CMakeFiles\\cmTC_ed9b6.dir/objects.a @CMakeFiles\\cmTC_ed9b6.dir\\objects1.rsp
+        D:\\TDMGCC\\bin\\gcc.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_ed9b6.dir/objects.a -Wl,--no-whole-archive -o cmTC_ed9b6.exe -Wl,--out-implib,libcmTC_ed9b6.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        mingw32-make.exe[1]: Leaving directory 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-pzsy09'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include]
+        end of search list found
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include] ==> [D:/TDMGCC/include]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include] ==> [D:/TDMGCC/x86_64-w64-mingw32/include]
+        implicit include dirs: [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include;D:/TDMGCC/include;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed;D:/TDMGCC/x86_64-w64-mingw32/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-pzsy09']
+        ignore line: []
+        ignore line: [Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 D:/TDMGCC/bin/mingw32-make.exe -f Makefile cmTC_ed9b6/fast]
+        ignore line: [D:/TDMGCC/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_ed9b6.dir\\build.make CMakeFiles/cmTC_ed9b6.dir/build]
+        ignore line: [mingw32-make.exe[1]: Entering directory 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-pzsy09']
+        ignore line: [Building C object CMakeFiles/cmTC_ed9b6.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [D:\\TDMGCC\\bin\\gcc.exe   -v -o CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj -c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=D:\\TDMGCC\\bin\\gcc.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../../../src/gcc-git-10.3.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,jit,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-filesystem-ts=yes --disable-libstdcxx-pch --enable-libstdcxx-threads --enable-libstdcxx-time=yes --enable-mingw-wildcard --with-gnu-ld --disable-werror --enable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=https://github.com/jmeubank/tdm-gcc/issues]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 10.3.0 (tdm64-1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/cc1.exe -quiet -v -iprefix D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/ -D_REENTRANT C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj -version -o C:\\Users\\17844\\AppData\\Local\\Temp\\ccbFIHJs.s]
+        ignore line: [GNU C17 (tdm64-1) version 10.3.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 10.3.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.23-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (tdm64-1) version 10.3.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 10.3.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.23-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 68074fcaab9f6b1377b55f7cea05149b]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj C:\\Users\\17844\\AppData\\Local\\Temp\\ccbFIHJs.s]
+        ignore line: [GNU assembler version 2.36.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.36.1]
+        ignore line: [COMPILER_PATH=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/]
+        ignore line: [D:/TDMGCC/bin/../libexec/gcc/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_ed9b6.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [Linking C executable cmTC_ed9b6.exe]
+        ignore line: ["C:\\Program Files\\CMake\\bin\\cmake.exe" -E cmake_link_script CMakeFiles\\cmTC_ed9b6.dir\\link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=D:\\TDMGCC\\bin\\gcc.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../../../src/gcc-git-10.3.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,jit,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-filesystem-ts=yes --disable-libstdcxx-pch --enable-libstdcxx-threads --enable-libstdcxx-time=yes --enable-mingw-wildcard --with-gnu-ld --disable-werror --enable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=https://github.com/jmeubank/tdm-gcc/issues]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 10.3.0 (tdm64-1) ]
+        ignore line: [COMPILER_PATH=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/]
+        ignore line: [D:/TDMGCC/bin/../libexec/gcc/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ed9b6.exe' '-mtune=generic' '-march=x86-64']
+        link line: [ D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/collect2.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccDrrAt2.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_ed9b6.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_ed9b6.dir/objects.a --no-whole-archive --out-implib libcmTC_ed9b6.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+          arg [D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/collect2.exe] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll] ==> ignore
+          arg [-plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccDrrAt2.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmoldname] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmoldname] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [--exclude-libs=libpthread.a] ==> ignore
+          arg [--undefined=__xl_f] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore
+          arg [cmTC_ed9b6.exe] ==> ignore
+          arg [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
+          arg [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o] ==> obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0]
+          arg [-LD:/TDMGCC/bin/../lib/gcc] ==> dir [D:/TDMGCC/bin/../lib/gcc]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../..] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [--whole-archive] ==> ignore
+          arg [CMakeFiles\\cmTC_ed9b6.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_ed9b6.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmoldname] ==> lib [moldname]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmoldname] ==> lib [moldname]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o] ==> obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o]
+          arg [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o] ==> obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+        ignore line: [collect2 version 10.3.0]
+        link line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccDrrAt2.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_ed9b6.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_ed9b6.dir/objects.a --no-whole-archive --out-implib libcmTC_ed9b6.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o] ==> linker [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe]
+        link line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccDrrAt2.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_ed9b6.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_ed9b6.dir/objects.a --no-whole-archive --out-implib libcmTC_ed9b6.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o] ==> linker architecture flags [-m;i386pep]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccDrrAt2.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_ed9b6.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_ed9b6.dir/objects.a --no-whole-archive --out-implib libcmTC_ed9b6.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+        linker tool for 'C': D:/TDMGCC/x86_64-w64-mingw32/bin/ld.exe -m;i386pep
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> [D:/TDMGCC/x86_64-w64-mingw32/lib/crt2.o]
+        collapse obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o]
+        collapse obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o] ==> [D:/TDMGCC/x86_64-w64-mingw32/lib/default-manifest.o]
+        collapse obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc] ==> [D:/TDMGCC/lib/gcc]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> [D:/TDMGCC/x86_64-w64-mingw32/lib]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib] ==> [D:/TDMGCC/lib]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib] ==> [D:/TDMGCC/x86_64-w64-mingw32/lib]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../..] ==> [D:/TDMGCC/lib]
+        implicit libs: [mingw32;gcc;pthread;gcc;kernel32;moldname;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;pthread;gcc;kernel32;moldname;mingwex;kernel32]
+        implicit objs: [D:/TDMGCC/x86_64-w64-mingw32/lib/crt2.o;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o;D:/TDMGCC/x86_64-w64-mingw32/lib/default-manifest.o;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+        implicit dirs: [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0;D:/TDMGCC/lib/gcc;D:/TDMGCC/x86_64-w64-mingw32/lib;D:/TDMGCC/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "D:/TDMGCC/x86_64-w64-mingw32/bin/ld.exe" "-v"
+      GNU ld (GNU Binutils) 2.36.1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-qtaudl"
+      binary: "D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-qtaudl"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-qtaudl'
+        
+        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 D:/TDMGCC/bin/mingw32-make.exe -f Makefile cmTC_59d60/fast
+        D:/TDMGCC/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_59d60.dir\\build.make CMakeFiles/cmTC_59d60.dir/build
+        mingw32-make.exe[1]: Entering directory 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-qtaudl'
+        Building CXX object CMakeFiles/cmTC_59d60.dir/CMakeCXXCompilerABI.cpp.obj
+        D:\\TDMGCC\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj -c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+        Using built-in specs.
+        COLLECT_GCC=D:\\TDMGCC\\bin\\g++.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../../../src/gcc-git-10.3.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,jit,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-filesystem-ts=yes --disable-libstdcxx-pch --enable-libstdcxx-threads --enable-libstdcxx-time=yes --enable-mingw-wildcard --with-gnu-ld --disable-werror --enable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=https://github.com/jmeubank/tdm-gcc/issues
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 10.3.0 (tdm64-1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
+         D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/cc1plus.exe -quiet -v -iprefix D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/ -D_REENTRANT C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj -version -o C:\\Users\\17844\\AppData\\Local\\Temp\\cc23K748.s
+        GNU C++14 (tdm64-1) version 10.3.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 10.3.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.23-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/x86_64-w64-mingw32"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/backward"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed"
+        ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/x86_64-w64-mingw32
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/backward
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include
+        End of search list.
+        GNU C++14 (tdm64-1) version 10.3.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 10.3.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.23-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 5e49fa89ed7bfe906173ae8e94e08de6
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
+         D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\17844\\AppData\\Local\\Temp\\cc23K748.s
+        GNU assembler version 2.36.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.36.1
+        COMPILER_PATH=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/;D:/TDMGCC/bin/../libexec/gcc/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/;D:/TDMGCC/bin/../lib/gcc/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
+        Linking CXX executable cmTC_59d60.exe
+        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E cmake_link_script CMakeFiles\\cmTC_59d60.dir\\link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=D:\\TDMGCC\\bin\\g++.exe
+        COLLECT_LTO_WRAPPER=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe
+        Target: x86_64-w64-mingw32
+        Configured with: ../../../src/gcc-git-10.3.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,jit,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-filesystem-ts=yes --disable-libstdcxx-pch --enable-libstdcxx-threads --enable-libstdcxx-time=yes --enable-mingw-wildcard --with-gnu-ld --disable-werror --enable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=https://github.com/jmeubank/tdm-gcc/issues
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 10.3.0 (tdm64-1) 
+        COMPILER_PATH=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/;D:/TDMGCC/bin/../libexec/gcc/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/
+        LIBRARY_PATH=D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/;D:/TDMGCC/bin/../lib/gcc/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/;D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_59d60.exe' '-mtune=generic' '-march=x86-64'
+         D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/collect2.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccRlaFFs.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_59d60.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_59d60.dir/objects.a --no-whole-archive --out-implib libcmTC_59d60.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o
+        collect2 version 10.3.0
+        D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccRlaFFs.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_59d60.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_59d60.dir/objects.a --no-whole-archive --out-implib libcmTC_59d60.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o
+        GNU ld (GNU Binutils) 2.36.1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_59d60.exe' '-mtune=generic' '-march=x86-64'
+        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E rm -f CMakeFiles\\cmTC_59d60.dir/objects.a
+        D:\\TDMGCC\\bin\\ar.exe qc CMakeFiles\\cmTC_59d60.dir/objects.a @CMakeFiles\\cmTC_59d60.dir\\objects1.rsp
+        D:\\TDMGCC\\bin\\g++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_59d60.dir/objects.a -Wl,--no-whole-archive -o cmTC_59d60.exe -Wl,--out-implib,libcmTC_59d60.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        mingw32-make.exe[1]: Leaving directory 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-qtaudl'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/x86_64-w64-mingw32]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/backward]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed]
+          add: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include]
+        end of search list found
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/x86_64-w64-mingw32] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/x86_64-w64-mingw32]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/backward] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/backward]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include] ==> [D:/TDMGCC/include]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed]
+        collapse include dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include] ==> [D:/TDMGCC/x86_64-w64-mingw32/include]
+        implicit include dirs: [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/x86_64-w64-mingw32;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/backward;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include;D:/TDMGCC/include;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed;D:/TDMGCC/x86_64-w64-mingw32/include]
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeParseImplicitLinkInfo.cmake:355 (find_library)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:289 (cmake_parse_implicit_link_info2)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "library"
+    variable: "CMAKE_CXX_IMPLICIT_LINK_LIBRARY_stdc++"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "libstdc++.a"
+    candidate_directories:
+      - "D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/"
+      - "D:/TDMGCC/lib/gcc/"
+      - "D:/TDMGCC/x86_64-w64-mingw32/lib/"
+      - "D:/TDMGCC/lib/"
+    found: "D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/libstdc++.a"
+    search_context:
+      ENV{PATH}:
+        - "D:\\TDMGCC\\bin"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\STM32 ST-LINK Utility\\ST-LINK Utility"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "D:\\TDMGCC\\bin"
+        - "D:\\Git\\cmd"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\17844\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "D:\\Microsoft VS Code\\bin"
+        - "D:\\mingw\\mingw64\\bin"
+        - "D:\\devc++\\Dev-Cpp\\MinGW64\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/OpenGLProject"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/OpenGLProject"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "C:/Program Files (x86)/OpenGLProject/bin"
+        - "C:/Program Files/CMake/bin"
+        - "/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
+        ignore line: [Change Dir: 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-qtaudl']
+        ignore line: []
+        ignore line: [Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 D:/TDMGCC/bin/mingw32-make.exe -f Makefile cmTC_59d60/fast]
+        ignore line: [D:/TDMGCC/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_59d60.dir\\build.make CMakeFiles/cmTC_59d60.dir/build]
+        ignore line: [mingw32-make.exe[1]: Entering directory 'D:/vscode_project/openglProject/build/CMakeFiles/CMakeScratch/TryCompile-qtaudl']
+        ignore line: [Building CXX object CMakeFiles/cmTC_59d60.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [D:\\TDMGCC\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj -c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=D:\\TDMGCC\\bin\\g++.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../../../src/gcc-git-10.3.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,jit,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-filesystem-ts=yes --disable-libstdcxx-pch --enable-libstdcxx-threads --enable-libstdcxx-time=yes --enable-mingw-wildcard --with-gnu-ld --disable-werror --enable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=https://github.com/jmeubank/tdm-gcc/issues]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 10.3.0 (tdm64-1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/cc1plus.exe -quiet -v -iprefix D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/ -D_REENTRANT C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj -version -o C:\\Users\\17844\\AppData\\Local\\Temp\\cc23K748.s]
+        ignore line: [GNU C++14 (tdm64-1) version 10.3.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 10.3.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.23-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/x86_64-w64-mingw32"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/backward"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed"]
+        ignore line: [ignoring duplicate directory "D:/TDMGCC/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/x86_64-w64-mingw32]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include/c++/backward]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../include]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/include-fixed]
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++14 (tdm64-1) version 10.3.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 10.3.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.23-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 5e49fa89ed7bfe906173ae8e94e08de6]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\17844\\AppData\\Local\\Temp\\cc23K748.s]
+        ignore line: [GNU assembler version 2.36.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.36.1]
+        ignore line: [COMPILER_PATH=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/]
+        ignore line: [D:/TDMGCC/bin/../libexec/gcc/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_59d60.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [Linking CXX executable cmTC_59d60.exe]
+        ignore line: ["C:\\Program Files\\CMake\\bin\\cmake.exe" -E cmake_link_script CMakeFiles\\cmTC_59d60.dir\\link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=D:\\TDMGCC\\bin\\g++.exe]
+        ignore line: [COLLECT_LTO_WRAPPER=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: ../../../src/gcc-git-10.3.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,jit,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-filesystem-ts=yes --disable-libstdcxx-pch --enable-libstdcxx-threads --enable-libstdcxx-time=yes --enable-mingw-wildcard --with-gnu-ld --disable-werror --enable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=https://github.com/jmeubank/tdm-gcc/issues]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 10.3.0 (tdm64-1) ]
+        ignore line: [COMPILER_PATH=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/]
+        ignore line: [D:/TDMGCC/bin/../libexec/gcc/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/]
+        ignore line: [LIBRARY_PATH=D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_59d60.exe' '-mtune=generic' '-march=x86-64']
+        link line: [ D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/collect2.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccRlaFFs.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_59d60.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_59d60.dir/objects.a --no-whole-archive --out-implib libcmTC_59d60.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+          arg [D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/collect2.exe] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll] ==> ignore
+          arg [-plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccRlaFFs.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmoldname] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-ladvapi32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lshell32] ==> ignore
+          arg [-plugin-opt=-pass-through=-luser32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lpthread] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmoldname] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmingwex] ==> ignore
+          arg [-plugin-opt=-pass-through=-lmsvcrt] ==> ignore
+          arg [-plugin-opt=-pass-through=-lkernel32] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [--exclude-libs=libpthread.a] ==> ignore
+          arg [--undefined=__xl_f] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore
+          arg [cmTC_59d60.exe] ==> ignore
+          arg [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
+          arg [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o] ==> obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0]
+          arg [-LD:/TDMGCC/bin/../lib/gcc] ==> dir [D:/TDMGCC/bin/../lib/gcc]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib]
+          arg [-LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../..] ==> dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [--whole-archive] ==> ignore
+          arg [CMakeFiles\\cmTC_59d60.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_59d60.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-Bstatic] ==> search static
+          arg [-lstdc++] ==> lib [SEARCH_STATIC:stdc++]
+          arg [-Bdynamic] ==> search dynamic
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmoldname] ==> lib [moldname]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmoldname] ==> lib [moldname]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o] ==> obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o]
+          arg [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o] ==> obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+        ignore line: [collect2 version 10.3.0]
+        link line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccRlaFFs.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_59d60.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_59d60.dir/objects.a --no-whole-archive --out-implib libcmTC_59d60.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o] ==> linker [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe]
+        link line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccRlaFFs.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_59d60.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_59d60.dir/objects.a --no-whole-archive --out-implib libcmTC_59d60.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o] ==> linker architecture flags [-m;i386pep]
+        ignore line: [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/liblto_plugin-0.dll -plugin-opt=D:/TDMGCC/bin/../libexec/gcc/x86_64-w64-mingw32/10.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\17844\\AppData\\Local\\Temp\\ccRlaFFs.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -m i386pep --exclude-libs=libpthread.a --undefined=__xl_f -Bdynamic -o cmTC_59d60.exe D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0 -LD:/TDMGCC/bin/../lib/gcc -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib -LD:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../.. -v --whole-archive CMakeFiles\\cmTC_59d60.dir/objects.a --no-whole-archive --out-implib libcmTC_59d60.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lpthread -lgcc -lkernel32 -lmoldname -lmingwex -lmsvcrt -lkernel32 D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+        linker tool for 'CXX': D:/TDMGCC/x86_64-w64-mingw32/bin/ld.exe -m;i386pep
+        search lib [SEARCH_STATIC:stdc++] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/libstdc++.a]
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> [D:/TDMGCC/x86_64-w64-mingw32/lib/crt2.o]
+        collapse obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o]
+        collapse obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o] ==> [D:/TDMGCC/x86_64-w64-mingw32/lib/default-manifest.o]
+        collapse obj [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0] ==> [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc] ==> [D:/TDMGCC/lib/gcc]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib/../lib] ==> [D:/TDMGCC/x86_64-w64-mingw32/lib]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../lib] ==> [D:/TDMGCC/lib]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../../../x86_64-w64-mingw32/lib] ==> [D:/TDMGCC/x86_64-w64-mingw32/lib]
+        collapse library dir [D:/TDMGCC/bin/../lib/gcc/x86_64-w64-mingw32/10.3.0/../../..] ==> [D:/TDMGCC/lib]
+        implicit libs: [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/libstdc++.a;mingw32;gcc;pthread;gcc;kernel32;moldname;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;pthread;gcc;kernel32;moldname;mingwex;kernel32]
+        implicit objs: [D:/TDMGCC/x86_64-w64-mingw32/lib/crt2.o;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/crtbegin.o;D:/TDMGCC/x86_64-w64-mingw32/lib/default-manifest.o;D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0/crtend.o]
+        implicit dirs: [D:/TDMGCC/lib/gcc/x86_64-w64-mingw32/10.3.0;D:/TDMGCC/lib/gcc;D:/TDMGCC/x86_64-w64-mingw32/lib;D:/TDMGCC/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "D:/TDMGCC/x86_64-w64-mingw32/bin/ld.exe" "-v"
+      GNU ld (GNU Binutils) 2.36.1
+...

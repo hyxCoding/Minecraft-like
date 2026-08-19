@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/vscode_project/openglProject/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,1 @@
+ D:/vscode_project/openglProject/lib/libglfw3.a D:/vscode_project/openglProject/lib/libassimp.dll.a -lopengl32 -lgdi32 -luser32 -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 
