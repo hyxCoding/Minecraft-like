@@ -1,15 +1,21 @@
 #include <glad/glad.h>
 #include "camera.hpp"
 
-Camera::Camera(const glm::vec3 &_up)
+Camera::Camera(const glm::vec3 &_up,const glm::vec3& offset)
 : m_up(_up)
+, m_offset(offset)
 {
     
 }
 
-void Camera::setPos(const glm::vec3 &_pos) { m_pos = _pos; }
+void Camera::setOrigin(const glm::vec3 &_origin)
+{
+    m_origin = _origin;
+    m_pos = _origin + m_offset;
+    return;
+}
 
-void Camera::setTarget(const glm::vec3 &_target) { m_target = _target; }
+void Camera::setFront(const glm::vec3 &_front) { m_front = _front; }
 
 void Camera::setFov(float _fov) { m_fov = _fov; }
 
@@ -27,7 +33,7 @@ const glm::mat4 &Camera::getProject() const { return m_project; }
 
 void Camera::update()
 {
-    m_view = glm::lookAt(m_pos,m_target,m_up);
+    m_view = glm::lookAt(m_pos,m_pos + m_front,m_up);
     m_project = glm::perspective(glm::radians(m_fov),m_aspectRatio,m_near,m_far);
     return;
 }

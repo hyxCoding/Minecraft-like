@@ -24,8 +24,9 @@ class BlockManager
         void clearRubbish();
         Block* rayCast(const glm::vec3& ray,const glm::vec3 origin,glm::vec3* output = nullptr);
         glm::vec3 resolveCollision(const glm::vec3& pos,const CollisionBox& box);
-        std::vector<int> getChunks(const glm::vec3& center,float size);
+        std::vector<int> getChunks(const glm::vec3& center,const glm::vec3& scale);
         bool hasBlockAt(const glm::vec3& pos);
+        bool isGrounded(const glm::vec3& pos,const CollisionBox& box);
     private:
         BlockManager();
         unsigned long long coord_to_chunk(const glm::vec3& pos) const;//坐标转块索引

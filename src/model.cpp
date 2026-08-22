@@ -24,7 +24,7 @@ void Model::loadModel(const std::string &path)
     const aiScene *scene = import.ReadFile(path,aiProcess_Triangulate);
     if(!scene || scene->mFlags & AI_SCENE_FLAGS_INCOMPLETE || !scene->mRootNode)
     {
-        std::cout << "ERROR::ASSIMP::" << import.GetErrorString() << std::endl;
+        std::cerr << "[ERROR]ASSIMP::" << import.GetErrorString() << std::endl;
         return;
     }
     directory = path.substr(0,path.find_last_of('/')) + "/";
@@ -106,7 +106,7 @@ std::vector<Texture> Model::loadMaterialTextures(aiMaterial *mat,aiTextureType t
         Texture texture;
         if(!TextureFromFile(texture.id,directory +  std::string(str.C_Str())))
         {
-            std::cout << "load material textures failed" << std::endl;
+            std::cerr << "[ERROR]load material textures failed" << std::endl;
             continue;
         }
         texture.type = typeName;
@@ -129,8 +129,8 @@ bool Model::TextureFromFile(unsigned int &texture,const std::string &path)
     glBindTexture(GL_TEXTURE_2D,texture);
     glTexParameteri(GL_TEXTURE_2D,GL_TEXTURE_WRAP_S,GL_REPEAT);
     glTexParameteri(GL_TEXTURE_2D,GL_TEXTURE_WRAP_T,GL_REPEAT);
-    glTexParameteri(GL_TEXTURE_2D,GL_TEXTURE_MIN_FILTER,GL_LINEAR);
-    glTexParameteri(GL_TEXTURE_2D,GL_TEXTURE_MAG_FILTER,GL_LINEAR);
+    glTexParameteri(GL_TEXTURE_2D,GL_TEXTURE_MIN_FILTER,GL_NEAREST);
+    glTexParameteri(GL_TEXTURE_2D,GL_TEXTURE_MAG_FILTER,GL_NEAREST);
     data = stbi_load(path.c_str(),&w,&h,&nrc,0);
     if(!data)
     {

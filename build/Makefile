@@ -248,6 +248,78 @@ src/crosshair.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/crosshair.cpp.s
 .PHONY : src/crosshair.cpp.s
 
+src/entity/entity.obj: src/entity/entity.cpp.obj
+.PHONY : src/entity/entity.obj
+
+# target to build an object file
+src/entity/entity.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj
+.PHONY : src/entity/entity.cpp.obj
+
+src/entity/entity.i: src/entity/entity.cpp.i
+.PHONY : src/entity/entity.i
+
+# target to preprocess a source file
+src/entity/entity.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.i
+.PHONY : src/entity/entity.cpp.i
+
+src/entity/entity.s: src/entity/entity.cpp.s
+.PHONY : src/entity/entity.s
+
+# target to generate assembly for a file
+src/entity/entity.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.s
+.PHONY : src/entity/entity.cpp.s
+
+src/entity/entityManager.obj: src/entity/entityManager.cpp.obj
+.PHONY : src/entity/entityManager.obj
+
+# target to build an object file
+src/entity/entityManager.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj
+.PHONY : src/entity/entityManager.cpp.obj
+
+src/entity/entityManager.i: src/entity/entityManager.cpp.i
+.PHONY : src/entity/entityManager.i
+
+# target to preprocess a source file
+src/entity/entityManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.i
+.PHONY : src/entity/entityManager.cpp.i
+
+src/entity/entityManager.s: src/entity/entityManager.cpp.s
+.PHONY : src/entity/entityManager.s
+
+# target to generate assembly for a file
+src/entity/entityManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.s
+.PHONY : src/entity/entityManager.cpp.s
+
+src/entity/player.obj: src/entity/player.cpp.obj
+.PHONY : src/entity/player.obj
+
+# target to build an object file
+src/entity/player.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj
+.PHONY : src/entity/player.cpp.obj
+
+src/entity/player.i: src/entity/player.cpp.i
+.PHONY : src/entity/player.i
+
+# target to preprocess a source file
+src/entity/player.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.i
+.PHONY : src/entity/player.cpp.i
+
+src/entity/player.s: src/entity/player.cpp.s
+.PHONY : src/entity/player.s
+
+# target to generate assembly for a file
+src/entity/player.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OpenGLProject.dir\build.make CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.s
+.PHONY : src/entity/player.cpp.s
+
 src/glad.obj: src/glad.c.obj
 .PHONY : src/glad.obj
 
@@ -464,6 +536,15 @@ help:
 	@echo ... src/crosshair.obj
 	@echo ... src/crosshair.i
 	@echo ... src/crosshair.s
+	@echo ... src/entity/entity.obj
+	@echo ... src/entity/entity.i
+	@echo ... src/entity/entity.s
+	@echo ... src/entity/entityManager.obj
+	@echo ... src/entity/entityManager.i
+	@echo ... src/entity/entityManager.s
+	@echo ... src/entity/player.obj
+	@echo ... src/entity/player.i
+	@echo ... src/entity/player.s
 	@echo ... src/glad.obj
 	@echo ... src/glad.i
 	@echo ... src/glad.s

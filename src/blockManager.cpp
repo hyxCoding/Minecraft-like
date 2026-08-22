@@ -1,4 +1,5 @@
 #include "blockManager.hpp"
+#include "collisionBox.hpp"
 #include "shader.hpp"
 #include "camera.hpp"
 #include <string>
@@ -226,7 +227,7 @@ Block* BlockManager::rayCast(const glm::vec3& ray,const glm::vec3 origin,glm::ve
     float out;
     float dist = 1e6;
     Block* res = nullptr;
-    std::vector<int> chunks = getChunks(origin,8.0f);
+    std::vector<int> chunks = getChunks(origin,glm::vec3(4.0f));
     for(auto& chunk : chunks)
     {
         for(auto& block : m_blocks_chunk_sorted[chunk])
@@ -265,14 +266,14 @@ glm::vec3 BlockManager::resolveCollision(const glm::vec3& pos,const CollisionBox
 {
     glm::vec3 res = pos;
     glm::vec3 out;
-    std::vector<int> chunks = getChunks(pos,4.0f);
+    std::vector<int> chunks = getChunks(pos,glm::vec3(2.0f));
     for(auto& chunk : chunks)
     {
         for(auto& block : m_blocks_chunk_sorted[chunk])
         {
             if(block != -1 && m_blocks[block] && m_blocks[block]->collisionWith(res,box,&out))
             {   
-                res += out;
+                res += out * 1.01f;//增加0.01余量
             }
         }
     }
@@ -319,11 +320,10 @@ bool BlockManager::chunkTest(const glm::vec3& pos,int*& out)
     return false; 
 }
 
-std::vector<int> BlockManager::getChunks(const glm::vec3& center,float size)
+std::vector<int> BlockManager::getChunks(const glm::vec3& center,const glm::vec3& scale)
 {
-    glm::vec3 half = glm::vec3(size / 2.0f);
-    glm::vec3 minP = center - half;
-    glm::vec3 maxP = center + half;
+    glm::vec3 minP = center - scale;
+    glm::vec3 maxP = center + scale;
     std::vector<int> res;
     for(float x = minP.x;x < maxP.x + m_chunk_size;x += m_chunk_size)
     {
@@ -351,4 +351,21 @@ bool BlockManager::hasBlockAt(const glm::vec3& pos)
     }
     int block = m_blocks_chunk_sorted[it->second][coord_to_index(pos)];
     return (block != -1 && m_blocks[block] && m_blocks[block]->isActive());
+}
+
+bool BlockManager::isGrounded(const glm::vec3& pos,const CollisionBox& box)
+{
+    glm::vec3 scale = box.XYZ() / 2.0f;
+    float x = scale.x;
+    float y = scale.y;
+    float z = scale.z;
+    bool res = false;
+    for(int i = -1;i <= 1;i++)
+    {
+        for(int j = -1;j <= 1;j++)
+        {
+            res |= hasBlockAt(pos + glm::vec3(i * x, -y, j * z));
+        }
+    }
+    return res;
 }

@@ -150,7 +150,7 @@ int Shader::findLoc(const std::string &name)
         loc = glGetUniformLocation(m_id,name.c_str());
         if(loc == -1)
         {
-            std::cerr << "[ERROR] failed to get uniform location " << std::endl;
+            std::cerr << "[ERROR] failed to get uniform location ->" << name <<  std::endl;
             return -1;
         }
         m_cache[name] = loc;
@@ -165,7 +165,7 @@ int Shader::findLoc(const std::string &name)
 
 unsigned int Shader::getUBI(const std::string &name)
 {
-    int loc;
+    unsigned int loc;
     auto it = m_cache.find(name);
     if(it == m_cache.end())
     {

@@ -76,5 +76,23 @@
   "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\crosshair.cpp.obj -c D:\\vscode_project\\openglProject\\src\\crosshair.cpp",
   "file": "D:/vscode_project/openglProject/src/crosshair.cpp",
   "output": "CMakeFiles/OpenGLProject.dir/src/crosshair.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\entity\\entity.cpp.obj -c D:\\vscode_project\\openglProject\\src\\entity\\entity.cpp",
+  "file": "D:/vscode_project/openglProject/src/entity/entity.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\entity\\entityManager.cpp.obj -c D:\\vscode_project\\openglProject\\src\\entity\\entityManager.cpp",
+  "file": "D:/vscode_project/openglProject/src/entity/entityManager.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj"
+},
+{
+  "directory": "D:/vscode_project/openglProject/build",
+  "command": "D:\\TDMGCC\\bin\\g++.exe  @CMakeFiles\\OpenGLProject.dir\\includes_CXX.rsp -g -std=gnu++17 -Wall -Wextra -g3 -o CMakeFiles\\OpenGLProject.dir\\src\\entity\\player.cpp.obj -c D:\\vscode_project\\openglProject\\src\\entity\\player.cpp",
+  "file": "D:/vscode_project/openglProject/src/entity/player.cpp",
+  "output": "CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj"
 }
 ]

@@ -15,6 +15,9 @@
 #include "skybox.hpp"
 #include "crosshair.hpp"
 #include "collisionBox.hpp"
+#include "model.hpp"
+#include "entity/entityManager.hpp"
+#include "entity/player.hpp"
 
 #define UNUSED(x) ((void*)(&x))
 
@@ -107,17 +110,11 @@ float grass_vertices[] =
 };
 
 
-
-
 float moveStep = 0.1f;
 float pitch = 0.0f;
 float yaw = 270.0f;
 float fov = 45.0;
 
-
-float preHight = 0.0f;
-int jumpCnt = 5;
-const int maxJumpCnt = 5;
 
 int screen_width = 800;
 int screen_height = 600;
@@ -130,7 +127,8 @@ unsigned int planks_oak_texture;
 unsigned int cobblestone_texture;
 unsigned int cur_texture;
 
-glm::vec3 cameraPos(0.0f,0.0f,3.0f);
+glm::vec3 playerPos(0.0f, 0.0f, 3.0f);
+glm::vec3 cameraOffset(0.0f,0.5f,0.0f);
 glm::vec3 cameraFront(0.0f,0.0f,-1.0f);
 glm::vec3 up(0.0f,1.0f,0.0f);
 
@@ -142,32 +140,23 @@ Camera *camera = nullptr;
 SkyBox* skybox = nullptr;
 Crosshair* crosshair = nullptr;
 CollisionBox* playerBox = nullptr;
+Player* player = nullptr;
 
-bool onLand()
-{
-    bool a = BlockManager::instance()->hasBlockAt(cameraPos + glm::vec3(-0.5f,-1.51f,0.5f));
-    bool b = BlockManager::instance()->hasBlockAt(cameraPos + glm::vec3(-0.5f,-1.51f,-0.5f));
-    bool c = BlockManager::instance()->hasBlockAt(cameraPos + glm::vec3(0.5f,-1.51f,0.5f));
-    bool d = BlockManager::instance()->hasBlockAt(cameraPos + glm::vec3(0.5f,-1.51f,-0.5f));
-    return a | b | c | d;
+float GetDeltaTime() {
+    static auto lastTime = std::chrono::high_resolution_clock::now();
+    auto currentTime = std::chrono::high_resolution_clock::now();
+    std::chrono::duration<float> delta = currentTime - lastTime;
+    lastTime = currentTime;
+    return delta.count(); 
 }
 
-void drop()
-{   
-    preHight = cameraPos.y;
-    cameraPos.y -= 0.16f;
-    return;
-}
-
-void jump()
-{
-    if(jumpCnt < maxJumpCnt)
-    {   
-        preHight = cameraPos.y;
-        cameraPos.y += 0.4f;
-        jumpCnt++;
-    }
-    return;
+int GetFrameDeltaTime() {
+    static auto lastTime = std::chrono::high_resolution_clock::now();
+    auto currentTime = std::chrono::high_resolution_clock::now();
+    std::chrono::duration<float> delta = currentTime - lastTime;
+    lastTime = currentTime;
+    
+    return (int)(delta.count() * 1000.0f); 
 }
 
 void callback(GLFWwindow *window,int w,int h)
@@ -217,6 +206,7 @@ void mouse_callback(GLFWwindow *window,double xpos,double ypos)
         front.z = cos(p) * sin(y);
         cameraFront = glm::normalize(front);
     }
+    player->getCamera()->setFront(cameraFront);
     return;
 }
 
@@ -255,7 +245,7 @@ void mouseButtonCallback(GLFWwindow* window, int button, int action, int mods)
 
             glm::vec3 pos = block->pos();
             pos[index] += diff[index] > 0.0f ? 1.0f : -1.0f;
-            if(Block::prePlaceTest(pos,*playerBox,cameraPos + glm::vec3(0.0f,-0.5f,0.0f)))
+            if(Block::prePlaceTest(pos,*playerBox,player->getPos()))
             {
                 BlockManager::instance()->create(pos,cur_texture,cur_isCubeMap);    
             }
@@ -294,43 +284,55 @@ void escape(GLFWwindow *window)
 void move(GLFWwindow *window)
 {   
     float len = std::sqrt(1.0 - std::pow(cameraFront.y,2.0));
-    float x = cameraFront.x / len * moveStep;
-    float z = cameraFront.z / len * moveStep;
+    float x = cameraFront.x / len * moveStep * 50.0f;
+    float z = cameraFront.z / len * moveStep * 50.0f;
+    btVector3 v = player->getRigidBody()->getLinearVelocity();
+    v[0] = v[2] = 0.0f;
     if(glfwGetKey(window,GLFW_KEY_W) == GLFW_PRESS)
     {
-        cameraPos.x += x;
-        cameraPos.z += z;
+        v[0] = x;
+        v[2] = z;
     }
 
     if(glfwGetKey(window,GLFW_KEY_S) == GLFW_PRESS)
     {
-        cameraPos.x += -x;
-        cameraPos.z += -z;
+        v[0] = -x;
+        v[2] = -z;
     }
 
     if(glfwGetKey(window,GLFW_KEY_A) == GLFW_PRESS)
     {
-        cameraPos.x += z;
-        cameraPos.z += -x;
+        v[0] = z;
+        v[2] = -x;
     }
 
     if(glfwGetKey(window,GLFW_KEY_D) == GLFW_PRESS)
     {
-        cameraPos.x += -z;
-        cameraPos.z += x;
+        v[0] = -z;
+        v[2] = x;
     }
 
     if(glfwGetKey(window,GLFW_KEY_SPACE) == GLFW_PRESS)
     {
-        if(onLand())
+        if(player->isGrounded())
         {
-            jumpCnt = 0;
+            v[1] = 5.0f;
         }
     }
 
-    if(glfwGetKey(window,GLFW_KEY_LEFT_SHIFT) == GLFW_PRESS)
+    if(glfwGetKey(window,GLFW_KEY_F) == GLFW_PRESS)
     {
-        //cameraPos.y += -moveStep;
+        btVector3 pv =  player->getRigidBody()->getLinearVelocity();
+        std::cout << pv.x() << " , " << pv.y() << " , " << pv.z() << std::endl;
+
+        if(player->isGrounded())
+        {
+            std::cout << "player isGrounded" << std::endl;
+        }
+        else
+        {
+            std::cout << "player not isGrounded" << std::endl;
+        }
     }
 
     if(glfwGetKey(window,GLFW_KEY_1) == GLFW_PRESS)
@@ -356,6 +358,8 @@ void move(GLFWwindow *window)
         cur_texture = cobblestone_texture;
         cur_isCubeMap = false;
     }
+
+    player->getRigidBody()->setLinearVelocity(v);
 
     return;
 }
@@ -387,11 +391,12 @@ int main()
     glfwSetScrollCallback(window,scroll_callback);
     glfwSetMouseButtonCallback(window,mouseButtonCallback);
 
-    camera = new Camera(up);
+    camera = new Camera(up,cameraOffset);
     camera->setFar(100.0f);
     camera->setNear(0.1f);
     camera->setFov(fov);
     camera->setAspectRatio((float)screen_width / (float)screen_height);
+    camera->setFront(cameraFront);
 
     stone_texture = TextureLoader::instance()->load_2D(stone_path);
     log_texture = TextureLoader::instance()->loadCubeMap(logFaces);
@@ -413,6 +418,17 @@ int main()
     cur_texture = log_texture;
     cur_isCubeMap = true;
 
+
+    Model bee("D:/3D_Model/character-a/character-a.obj");
+    Shader bee_shader("../../res/shader/entity_V.glsl","../../res/shader/entity_F.glsl");
+    bee_shader.use();
+    model = glm::mat4(1.0f);
+    model = glm::translate(model,glm::vec3(5.0f,5.0f,5.0f));
+    bee_shader.setMat4("model",model);
+
+    player = EntityManager::instance()->create<Player>(0.0f,100.0f,1.0f,1.0f,1.0f,1.2f,
+    playerPos,*playerBox,&bee,camera);
+
     glEnable(GL_DEPTH_TEST);
     glEnable(GL_CULL_FACE);
     glDepthFunc(GL_LEQUAL);
@@ -421,26 +437,20 @@ int main()
         glClearColor(0.2f,0.3f,0.3f,1.0f);
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
         escape(window);
-        if(!onLand())
-        {
-            drop();
-        }
-        jump();
-        cameraPos = BlockManager::instance()->resolveCollision(cameraPos + glm::vec3(0.0f,-0.5f,0.0f),*playerBox) - glm::vec3(0.0f,-0.5f,0.0f);
         move(window);
-        camera->setPos(cameraPos);
-        camera->setTarget(cameraPos + cameraFront);
-        camera->update();
-        BlockManager::instance()->draw(*camera);
+        
+        BlockManager::instance()->draw(*player->getCamera());
+        EntityManager::instance()->update(GetDeltaTime());
+        EntityManager::instance()->draw(*player->getCamera());
         glDisable(GL_CULL_FACE);
-        skybox->draw(*camera);
+        skybox->draw(*player->getCamera());
         glEnable(GL_CULL_FACE);
 
         crosshair->draw();
 
         glfwSwapBuffers(window);
         glfwPollEvents();
-        std::this_thread::sleep_for(std::chrono::milliseconds(16));
+        std::this_thread::sleep_for(std::chrono::milliseconds(std::max(0,16 - GetFrameDeltaTime())));
     }
     glfwTerminate();
     return 0;

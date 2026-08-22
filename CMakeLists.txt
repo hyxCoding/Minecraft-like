@@ -23,17 +23,25 @@ add_executable(OpenGLProject
     src/skybox.cpp
     src/collisionBox.cpp
     src/crosshair.cpp
+    src/entity/entity.cpp
+    src/entity/entityManager.cpp
+    src/entity/player.cpp
 )
 
 # 包含头文件路径
 target_include_directories(OpenGLProject PRIVATE 
     ${CMAKE_SOURCE_DIR}/include
+    ${CMAKE_SOURCE_DIR}/include/Bullet
+    ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
 
 # 链接 GLFW 静态库（直接指定 .a 文件路径）
 target_link_libraries(OpenGLProject 
     ${CMAKE_SOURCE_DIR}/lib/libglfw3.a
     ${CMAKE_SOURCE_DIR}/lib/libassimp.dll.a
+    ${CMAKE_SOURCE_DIR}/lib/libBulletDynamics.a
+    ${CMAKE_SOURCE_DIR}/lib/libBulletCollision.a
+    ${CMAKE_SOURCE_DIR}/lib/libLinearMath.a
     opengl32
     gdi32
     user32

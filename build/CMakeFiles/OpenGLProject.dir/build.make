@@ -266,6 +266,51 @@ CMakeFiles/OpenGLProject.dir/src/crosshair.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OpenGLProject.dir/src/crosshair.cpp.s"
 	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\vscode_project\openglProject\src\crosshair.cpp -o CMakeFiles\OpenGLProject.dir\src\crosshair.cpp.s
 
+CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj: CMakeFiles/OpenGLProject.dir/flags.make
+CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj: CMakeFiles/OpenGLProject.dir/includes_CXX.rsp
+CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj: D:/vscode_project/openglProject/src/entity/entity.cpp
+CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj: CMakeFiles/OpenGLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\vscode_project\openglProject\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj -MF CMakeFiles\OpenGLProject.dir\src\entity\entity.cpp.obj.d -o CMakeFiles\OpenGLProject.dir\src\entity\entity.cpp.obj -c D:\vscode_project\openglProject\src\entity\entity.cpp
+
+CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.i"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\vscode_project\openglProject\src\entity\entity.cpp > CMakeFiles\OpenGLProject.dir\src\entity\entity.cpp.i
+
+CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.s"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\vscode_project\openglProject\src\entity\entity.cpp -o CMakeFiles\OpenGLProject.dir\src\entity\entity.cpp.s
+
+CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj: CMakeFiles/OpenGLProject.dir/flags.make
+CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj: CMakeFiles/OpenGLProject.dir/includes_CXX.rsp
+CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj: D:/vscode_project/openglProject/src/entity/entityManager.cpp
+CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj: CMakeFiles/OpenGLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\vscode_project\openglProject\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj -MF CMakeFiles\OpenGLProject.dir\src\entity\entityManager.cpp.obj.d -o CMakeFiles\OpenGLProject.dir\src\entity\entityManager.cpp.obj -c D:\vscode_project\openglProject\src\entity\entityManager.cpp
+
+CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.i"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\vscode_project\openglProject\src\entity\entityManager.cpp > CMakeFiles\OpenGLProject.dir\src\entity\entityManager.cpp.i
+
+CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.s"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\vscode_project\openglProject\src\entity\entityManager.cpp -o CMakeFiles\OpenGLProject.dir\src\entity\entityManager.cpp.s
+
+CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj: CMakeFiles/OpenGLProject.dir/flags.make
+CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj: CMakeFiles/OpenGLProject.dir/includes_CXX.rsp
+CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj: D:/vscode_project/openglProject/src/entity/player.cpp
+CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj: CMakeFiles/OpenGLProject.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\vscode_project\openglProject\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj -MF CMakeFiles\OpenGLProject.dir\src\entity\player.cpp.obj.d -o CMakeFiles\OpenGLProject.dir\src\entity\player.cpp.obj -c D:\vscode_project\openglProject\src\entity\player.cpp
+
+CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.i"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\vscode_project\openglProject\src\entity\player.cpp > CMakeFiles\OpenGLProject.dir\src\entity\player.cpp.i
+
+CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.s"
+	D:\TDMGCC\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\vscode_project\openglProject\src\entity\player.cpp -o CMakeFiles\OpenGLProject.dir\src\entity\player.cpp.s
+
 # Object files for target OpenGLProject
 OpenGLProject_OBJECTS = \
 "CMakeFiles/OpenGLProject.dir/src/main.cpp.obj" \
@@ -280,7 +325,10 @@ OpenGLProject_OBJECTS = \
 "CMakeFiles/OpenGLProject.dir/src/textureLoader.cpp.obj" \
 "CMakeFiles/OpenGLProject.dir/src/skybox.cpp.obj" \
 "CMakeFiles/OpenGLProject.dir/src/collisionBox.cpp.obj" \
-"CMakeFiles/OpenGLProject.dir/src/crosshair.cpp.obj"
+"CMakeFiles/OpenGLProject.dir/src/crosshair.cpp.obj" \
+"CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj" \
+"CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj" \
+"CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj"
 
 # External object files for target OpenGLProject
 OpenGLProject_EXTERNAL_OBJECTS =
@@ -298,13 +346,19 @@ bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/src/textureLoader.cpp.obj
 bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/src/skybox.cpp.obj
 bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/src/collisionBox.cpp.obj
 bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/src/crosshair.cpp.obj
+bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/src/entity/entity.cpp.obj
+bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/src/entity/entityManager.cpp.obj
+bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/src/entity/player.cpp.obj
 bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/build.make
 bin/OpenGLProject.exe: D:/vscode_project/openglProject/lib/libglfw3.a
 bin/OpenGLProject.exe: D:/vscode_project/openglProject/lib/libassimp.dll.a
+bin/OpenGLProject.exe: D:/vscode_project/openglProject/lib/libBulletDynamics.a
+bin/OpenGLProject.exe: D:/vscode_project/openglProject/lib/libBulletCollision.a
+bin/OpenGLProject.exe: D:/vscode_project/openglProject/lib/libLinearMath.a
 bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/linkLibs.rsp
 bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/objects1.rsp
 bin/OpenGLProject.exe: CMakeFiles/OpenGLProject.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\vscode_project\openglProject\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable bin\OpenGLProject.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\vscode_project\openglProject\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Linking CXX executable bin\OpenGLProject.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\OpenGLProject.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
